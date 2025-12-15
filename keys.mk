@@ -14,3 +14,5 @@ PRODUCT_CERTIFICATE_OVERRIDES := \
     ServiceUwbResources:releasekey \
     ServiceWifiResources:releasekey \
     WifiDialog:releasekey
+
+PRODUCT_MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES := $(dir $(PRODUCT_DEFAULT_DEV_CERTIFICATE))
